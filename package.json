@@ -176,6 +176,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$mol_fetch",
     "$mol_rest_code",
     "$mol_rest",
