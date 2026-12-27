@@ -1,6 +1,6 @@
 {
   "name": "hyoo_realworld",
-  "version": "0.0.20261226135958",
+  "version": "0.0.20261227141705",
   "exports": {
     "node": {
       "import": "./node.mjs",
